@@ -70,6 +70,6 @@ X-Connect-To: 192.168.1.1:80
 
 ## `url`(hardcode)
 
-You can hardcode a target at config. No matter how your request says, the tunnel will always open between you and your hardcoded server.
+You can hardcode a target at config. No matter what your request says, the tunnel will always open between you and your hardcoded server.
 
 Example config: "target" => `"url:192.168.1.1:80"` (don't forget the `,`)
