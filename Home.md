@@ -8,4 +8,11 @@ Prerequisites:
 2. A Port directly to Internet is required currently because this middleware is not Reverse-Proxy-Friendly.
 3. A legal reason to use it
 
-We support three features and three ways to specify target, Check out!
+How to run:
+
+1. Edit `config.json`
+2. Run `node app`
+
+No `npm install` is required.
+
+We support [three features](Features) and [three ways to specify target](Target-Selection-Policy), Check them out!
